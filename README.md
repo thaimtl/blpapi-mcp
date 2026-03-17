@@ -51,9 +51,10 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ```bash
 git clone https://github.com/djsamseng/blpapi-mcp
 ```
-3. Setup the venv
+3. Setup the venv and install dependencies
 ```bash
 uv venv
+uv sync
 source .venv/bin/activate
 ```
 4. Run the MCP server
