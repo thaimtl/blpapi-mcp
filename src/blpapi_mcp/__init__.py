@@ -8,8 +8,8 @@ from . import blp_mcp_server
 def parse_args():
   parser = argparse.ArgumentParser()
   parser.add_argument("--sse", action="store_true", help="Run an sse server instead of stdio")
-  parser.add_argument("--host", type=str, default=None)
-  parser.add_argument("--port", type=int, default=None)
+  parser.add_argument("--host", type=str, default=None, help="SSE server host (default: 127.0.0.1)")
+  parser.add_argument("--port", type=int, default=None, help="SSE server port (default: 8000)")
 
   args = parser.parse_args()
   is_sse = args.sse or args.host != None or args.port != None
