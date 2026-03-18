@@ -65,7 +65,7 @@ def serve(args: types.StartupArgs):
 
   @mcp.tool(
     name="dividend",
-    description="Get Bloomberg divident / split history"
+    description="Get Bloomberg dividend / split history"
   )
   async def dividend(tickers:typing.List[str], typ:str="all", start_date:typing.Union[None,str]=None, end_date:typing.Union[None,str]=None, kwargs:types.BloombergKWArgs=None) -> pd.DataFrame:
     return blp.dividend(tickers=tickers, typ=typ, start_date=start_date, end_date=end_date, kwargs=kwargs)
