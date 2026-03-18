@@ -34,7 +34,7 @@ uv run blpapi-mcp --sse --host 127.0.0.1 --port 8000
 ## Using blpapi-mcp from [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/tutorials#set-up-model-context-protocol-mcp)
 - Replace the url with the MCP server running from above
 ```bash
-claud mcp add --transport sse blpapi-mcp http://127.0.0.1:8000/sse
+claude mcp add --transport sse blpapi-mcp http://127.0.0.1:8000/sse
 ```
 - [Remote hosts for Claude Desktop is still in development](https://modelcontextprotocol.io/quickstart/user#1-download-claude-for-desktop)
 
@@ -54,6 +54,7 @@ git clone https://github.com/djsamseng/blpapi-mcp
 3. Setup the venv
 ```bash
 uv venv
+uv sync
 source .venv/bin/activate
 ```
 4. Run the MCP server
